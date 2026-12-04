@@ -14,9 +14,9 @@ on:
         default: true
 
       rpk:
-        description: Build a Vela RPK instead of an Android APK.
+        description: Build a Vela RPK instead of an Android APK. Defaults to true when the caller repository name ends with '_watch'.
         type: boolean
-        default: false
+        default: ${{ endsWith(github.repository, '_watch') }}
 
       node-version:
         description: Node.js version used for RPK builds.
