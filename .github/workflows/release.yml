@@ -182,6 +182,7 @@ jobs:
         run: |
           if [ -n "${{ inputs.npm-build-command }}" ]; then
             ${{ inputs.npm-build-command }}
+            :
           elif [ "${{ inputs.release }}" = "true" ]; then
             npm run release
           else
